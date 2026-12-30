@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f0f1a"/>
+      <stop offset="100%" stop-color="#0a0a1a"/>
+    </linearGradient>
+    <linearGradient id="garment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f1f3a"/>
+      <stop offset="100%" stop-color="#0a0a1a"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.04)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.25)"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#vignette)"/>
+  <!-- ghost mannequin / figure hint -->
+  <ellipse cx="300" cy="150" rx="55" ry="65" fill="#0a0a1a" opacity="0.3"/>
+  <path d="M 250 120 Q 300 100 350 120 L 350 180 Q 300 200 250 180 Z" fill="#0a0a1a" opacity="0.3"/>
+  <g transform="translate(0,0)">
+    
+    <!-- cami/singlet top -->
+    <path d="M 275 145
+             C 285 140, 315 140, 325 145
+             L 335 165
+             C 340 200, 345 240, 350 280
+             C 355 310, 358 340, 358 360
+             L 242 360
+             C 242 340, 245 310, 250 280
+             C 255 240, 260 200, 265 165 Z"
+          fill="url(#garment)" stroke="#8a8ab0" stroke-width="2"/>
+    <!-- neckline -->
+    <path d="M 275 145 Q 300 165 325 145" fill="none" stroke="#c9a96a" stroke-width="2.5"/>
+    <!-- straps -->
+    <line x1="285" y1="140" x2="280" y2="120" stroke="#8a8ab0" stroke-width="4"/>
+    <line x1="315" y1="140" x2="320" y2="120" stroke="#8a8ab0" stroke-width="4"/>
+    <!-- sequin texture suggestion -->
+    <circle cx="285" cy="200" r="3" fill="#c9a96a" opacity="0.6"/>
+    <circle cx="315" cy="220" r="2.5" fill="#c9a96a" opacity="0.5"/>
+    <circle cx="295" cy="250" r="2" fill="#c9a96a" opacity="0.4"/>
+    <circle cx="325" cy="270" r="3" fill="#c9a96a" opacity="0.5"/>
+    <circle cx="275" cy="290" r="2.5" fill="#c9a96a" opacity="0.4"/>
+  
+  </g>
+  <!-- label -->
+  <text x="300" y="785" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" font-style="italic" letter-spacing="4"
+        fill="#c9a96a" opacity="0.85">@alreyboutique · 5</text>
+</svg>

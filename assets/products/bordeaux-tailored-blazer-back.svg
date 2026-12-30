@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f1416"/>
+      <stop offset="100%" stop-color="#3a1416"/>
+    </linearGradient>
+    <linearGradient id="garment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c1f1f"/>
+      <stop offset="100%" stop-color="#3a1416"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.04)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.25)"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#vignette)"/>
+  <!-- ghost mannequin / figure hint -->
+  <ellipse cx="300" cy="150" rx="55" ry="65" fill="#3a1416" opacity="0.3"/>
+  <path d="M 250 120 Q 300 100 350 120 L 350 180 Q 300 200 250 180 Z" fill="#3a1416" opacity="0.3"/>
+  <g transform="translate(0,0)">
+    
+    <!-- blazer -->
+    <path d="M 300 130
+             C 275 130, 260 155, 268 185
+             C 272 210, 265 235, 255 265
+             C 240 305, 235 360, 238 420
+             L 362 420
+             C 365 360, 360 305, 345 265
+             C 335 235, 328 210, 332 185
+             C 340 155, 325 130, 300 130 Z"
+          fill="url(#garment)" stroke="#c9a96a" stroke-width="2"/>
+    <!-- lapel -->
+    <path d="M 280 145 L 300 220 L 320 145" fill="none" stroke="#c9a96a" stroke-width="3"/>
+    <!-- buttons -->
+    <circle cx="300" cy="280" r="5" fill="#c9a96a"/>
+    <circle cx="300" cy="320" r="5" fill="#c9a96a"/>
+    <!-- pocket square -->
+    <rect x="318" y="240" width="14" height="14" fill="#c9a96a" opacity="0.7" transform="rotate(15 325 247)"/>
+  
+  </g>
+  <!-- label -->
+  <text x="300" y="785" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" font-style="italic" letter-spacing="4"
+        fill="#c9a96a" opacity="0.85">Tailored Blazer · Back</text>
+</svg>
