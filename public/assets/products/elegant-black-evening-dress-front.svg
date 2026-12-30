@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#2a2a2a"/>
+    </linearGradient>
+    <linearGradient id="garment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#2a2a2a"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.04)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.25)"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#vignette)"/>
+  <!-- ghost mannequin / figure hint -->
+  <ellipse cx="300" cy="150" rx="55" ry="65" fill="#2a2a2a" opacity="0.3"/>
+  <path d="M 250 120 Q 300 100 350 120 L 350 180 Q 300 200 250 180 Z" fill="#2a2a2a" opacity="0.3"/>
+  <g transform="translate(0,0)">
+    
+    <!-- gown silhouette -->
+    <path d="M 300 140
+             C 280 140, 270 155, 272 175
+             C 274 195, 268 210, 260 230
+             C 250 260, 240 280, 235 300
+             C 230 320, 228 340, 230 360
+             L 370 360
+             C 372 340, 370 320, 365 300
+             C 360 280, 350 260, 340 230
+             C 332 210, 326 195, 328 175
+             C 330 155, 320 140, 300 140 Z"
+          fill="url(#garment)" stroke="#c9a96a" stroke-width="2"/>
+    <!-- skirt -->
+    <path d="M 230 360
+             C 200 420, 180 520, 175 640
+             C 173 680, 172 720, 175 760
+             L 425 760
+             C 428 720, 427 680, 425 640
+             C 420 520, 400 420, 370 360 Z"
+          fill="url(#garment)" stroke="#c9a96a" stroke-width="2"/>
+    <!-- waist detail -->
+    <path d="M 230 360 Q 300 380 370 360" fill="none" stroke="#c9a96a" stroke-width="3"/>
+    <!-- train suggestion -->
+    <path d="M 175 640 Q 300 680 425 640 L 425 680 Q 300 720 175 680 Z" fill="#2a2a2a" opacity="0.5"/>
+  
+  </g>
+  <!-- label -->
+  <text x="300" y="785" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" font-style="italic" letter-spacing="4"
+        fill="#c9a96a" opacity="0.85">Evening Gown</text>
+</svg>

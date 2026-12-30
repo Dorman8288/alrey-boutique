@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5e6e8"/>
+      <stop offset="100%" stop-color="#c08090"/>
+    </linearGradient>
+    <linearGradient id="garment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8a0a8"/>
+      <stop offset="100%" stop-color="#c08090"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.04)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.25)"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#vignette)"/>
+  <!-- ghost mannequin / figure hint -->
+  <ellipse cx="300" cy="150" rx="55" ry="65" fill="#c08090" opacity="0.3"/>
+  <path d="M 250 120 Q 300 100 350 120 L 350 180 Q 300 200 250 180 Z" fill="#c08090" opacity="0.3"/>
+  <g transform="translate(0,0)">
+    
+    <!-- dress silhouette -->
+    <path d="M 300 140
+             C 282 140, 272 155, 274 175
+             C 276 195, 270 210, 262 230
+             C 252 260, 245 280, 242 300
+             L 358 300
+             C 355 280, 348 260, 338 230
+             C 330 210, 324 195, 326 175
+             C 328 155, 318 140, 300 140 Z"
+          fill="url(#garment)" stroke="#8a4a5a" stroke-width="2"/>
+    <!-- flared skirt -->
+    <path d="M 242 300
+             C 220 360, 200 440, 195 540
+             C 193 570, 192 600, 195 620
+             L 405 620
+             C 408 600, 407 570, 405 540
+             C 400 440, 380 360, 358 300 Z"
+          fill="url(#garment)" stroke="#8a4a5a" stroke-width="2"/>
+    <!-- waist seam -->
+    <path d="M 242 300 Q 300 320 358 300" fill="none" stroke="#8a4a5a" stroke-width="2.5"/>
+  
+  </g>
+  <!-- label -->
+  <text x="300" y="785" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" font-style="italic" letter-spacing="4"
+        fill="#8a4a5a" opacity="0.85">Cocktail Dresses</text>
+</svg>

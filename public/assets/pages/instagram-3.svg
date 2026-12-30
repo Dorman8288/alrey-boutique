@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a2218"/>
+      <stop offset="100%" stop-color="#a8884a"/>
+    </linearGradient>
+    <linearGradient id="garment" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9a96a"/>
+      <stop offset="100%" stop-color="#a8884a"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.04)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.25)"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#vignette)"/>
+  <!-- ghost mannequin / figure hint -->
+  <ellipse cx="300" cy="150" rx="55" ry="65" fill="#a8884a" opacity="0.3"/>
+  <path d="M 250 120 Q 300 100 350 120 L 350 180 Q 300 200 250 180 Z" fill="#a8884a" opacity="0.3"/>
+  <g transform="translate(0,0)">
+    
+    <!-- blazer -->
+    <path d="M 300 130
+             C 278 130, 265 150, 270 175
+             C 273 195, 268 210, 258 235
+             C 245 270, 240 300, 242 330
+             L 358 330
+             C 360 300, 355 270, 342 235
+             C 332 210, 327 195, 330 175
+             C 335 150, 322 130, 300 130 Z"
+          fill="url(#garment)" stroke="#c9a96a" stroke-width="2"/>
+    <!-- lapel -->
+    <path d="M 285 145 L 300 200 L 315 145" fill="none" stroke="#f2e4c8" stroke-width="2.5"/>
+    <!-- trouser -->
+    <path d="M 255 340
+             C 245 400, 240 500, 238 620
+             L 285 620
+             L 290 430
+             L 310 430
+             L 315 620
+             L 362 620
+             C 360 500, 355 400, 345 340 Z"
+          fill="#a8884a" stroke="#c9a96a" stroke-width="2"/>
+    <!-- belt -->
+    <rect x="255" y="330" width="90" height="14" fill="#f2e4c8" opacity="0.85"/>
+  
+  </g>
+  <!-- label -->
+  <text x="300" y="785" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" font-style="italic" letter-spacing="4"
+        fill="#f2e4c8" opacity="0.85">@alreyboutique · 3</text>
+</svg>

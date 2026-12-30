@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1200" width="2000" height="1200">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e0d0b"/>
+      <stop offset="50%" stop-color="#1a1712"/>
+      <stop offset="100%" stop-color="#0e0d0b"/>
+    </linearGradient>
+    <linearGradient id="heroGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9a96a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#c9a96a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="2000" height="1200" fill="url(#heroBg)"/>
+  <rect width="2000" height="800" fill="url(#heroGlow)"/>
+  <!-- floor line -->
+  <rect x="0" y="900" width="2000" height="1" fill="#c9a96a" opacity="0.2"/>
+  <!-- three garment silhouettes -->
+  <g transform="translate(400,280) scale(0.9)">
+    <ellipse cx="300" cy="150" rx="60" ry="75" fill="#1f1a14"/>
+    <path d="M 230 360 C 200 420 180 520 175 640 L 425 640 L 425 760 L 175 760 C 172 720 173 680 175 640 C 180 520 200 420 230 360 Z" fill="#c9a96a" opacity="0.85"/>
+    <path d="M 230 360 C 250 320 350 320 370 360 L 370 380 C 350 400 250 400 230 380 Z" fill="#a8884a" opacity="0.9"/>
+  </g>
+  <g transform="translate(850,240) scale(0.95)">
+    <ellipse cx="300" cy="150" rx="65" ry="80" fill="#1f1a14"/>
+    <path d="M 275 145 C 285 140 315 140 325 145 L 335 165 C 340 200 345 240 350 280 C 355 310 358 340 358 360 L 242 360 C 242 340 245 310 250 280 C 255 240 260 200 265 165 Z" fill="#d8c8a8" opacity="0.85"/>
+    <path d="M 275 145 Q 300 165 325 145" fill="none" stroke="#8a6a3a" stroke-width="3"/>
+  </g>
+  <g transform="translate(1300,290) scale(0.9)">
+    <ellipse cx="300" cy="150" rx="60" ry="75" fill="#1f1a14"/>
+    <path d="M 300 130 C 275 130 260 155 268 185 C 272 210 265 235 255 265 C 240 305 235 360 238 420 L 362 420 C 365 360 360 305 345 265 C 335 235 328 210 332 185 C 340 155 325 130 300 130 Z" fill="#5c1f1f" opacity="0.9"/>
+    <path d="M 280 145 L 300 220 L 320 145" fill="none" stroke="#c9a96a" stroke-width="3"/>
+    <circle cx="300" cy="280" r="5" fill="#c9a96a"/>
+    <circle cx="300" cy="320" r="5" fill="#c9a96a"/>
+  </g>
+  <!-- subtle particles -->
+  <circle cx="600" cy="500" r="2" fill="#c9a96a" opacity="0.4"/>
+  <circle cx="1100" cy="400" r="1.5" fill="#c9a96a" opacity="0.3"/>
+  <circle cx="1500" cy="600" r="2.5" fill="#c9a96a" opacity="0.4"/>
+  <circle cx="900" cy="700" r="1.5" fill="#c9a96a" opacity="0.3"/>
+  <circle cx="500" cy="300" r="1.5" fill="#c9a96a" opacity="0.4"/>
+  <circle cx="1400" cy="350" r="2" fill="#c9a96a" opacity="0.3"/>
+</svg>

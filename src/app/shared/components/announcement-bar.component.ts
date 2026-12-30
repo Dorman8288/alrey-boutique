@@ -4,9 +4,8 @@ import { Component } from '@angular/core';
   selector: 'app-announcement-bar',
   template: `
     <div class="announcement-bar">
-      Complimentary alterations on all occasion wear &mdash; visit us at Capilano Mall
+      Complimentary styling sessions this week · Book at Capilano Mall
     </div>
   `,
-  standalone: true,
 })
 export class AnnouncementBarComponent {}

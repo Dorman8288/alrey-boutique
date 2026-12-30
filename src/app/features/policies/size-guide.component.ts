@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
+import { RevealDirective } from '../../shared/directives/reveal.directive';
 
 @Component({
   selector: 'app-size-guide',
+  imports: [RevealDirective],
   template: `
-    <div class="policy-page">
+    <div class="policy-page" appReveal>
       <h1>Size Guide</h1>
       <p class="last-updated">Last updated: January 2025</p>
 

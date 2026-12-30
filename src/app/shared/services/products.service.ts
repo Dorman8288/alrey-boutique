@@ -2,7 +2,6 @@ import { Injectable } from '@angular/core';
 import { Collection, Product } from '../models/product.model';
 
 const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
-const PL = 'https://picsum.photos/seed';
 
 const PRODUCTS: Product[] = [
   {
@@ -17,8 +16,8 @@ const PRODUCTS: Product[] = [
       'A timeless silhouette in flowing satin crepe, this floor-length gown features a sculpted bodice with delicate draping and a gentle train. Perfect for galas, weddings and formal evenings.',
     details: ['Satin crepe with soft sheen', 'Concealed back zip', 'Side slit for ease of movement', 'Fully lined'],
     badge: 'bestseller',
-    imagePrimary: `${PL}/alrey-black-gown/front`,
-    imageSecondary: `${PL}/alrey-black-gown/back`,
+    imagePrimary: `/assets/products/elegant-black-evening-dress-front.svg`,
+    imageSecondary: `/assets/products/elegant-black-evening-dress-back.svg`,
   },
   {
     slug: 'powder-blue-belted-blazer-set',
@@ -32,8 +31,8 @@ const PRODUCTS: Product[] = [
       'A polished two-piece set featuring a structured belted blazer and matching wide-leg trouser. Italian crepe keeps its shape while remaining comfortable all day.',
     details: ['Italian stretch crepe', 'Notch lapel', 'Side pockets', 'Dry clean only'],
     badge: 'new',
-    imagePrimary: `${PL}/alrey-blue-set/front`,
-    imageSecondary: `${PL}/alrey-blue-set/back`,
+    imagePrimary: `/assets/products/powder-blue-belted-blazer-set-front.svg`,
+    imageSecondary: `/assets/products/powder-blue-belted-blazer-set-back.svg`,
   },
   {
     slug: 'luxe-radiance-metallic-gown',
@@ -48,8 +47,8 @@ const PRODUCTS: Product[] = [
       'Liquid metallic sheen meets effortless elegance. This bias-cut gown skims the body and catches the light with every step — a statement for special occasions.',
     details: ['Bias-cut metallic jersey', 'V-neckline', 'Side slit', 'Stretch fit'],
     badge: 'sale',
-    imagePrimary: `${PL}/alrey-metallic-gown/front`,
-    imageSecondary: `${PL}/alrey-metallic-gown/back`,
+    imagePrimary: `/assets/products/luxe-radiance-metallic-gown-front.svg`,
+    imageSecondary: `/assets/products/luxe-radiance-metallic-gown-back.svg`,
   },
   {
     slug: 'ivory-silk-column-dress',
@@ -62,8 +61,8 @@ const PRODUCTS: Product[] = [
     description:
       'A clean column silhouette in lustrous silk charmeuse. Minimalist lines and a plunging neckline make it a refined choice for dinners and ceremonies.',
     details: ['100% silk charmeuse', 'Plunging V-neck', 'Side zipper', 'Midi length'],
-    imagePrimary: `${PL}/alrey-ivory-dress/front`,
-    imageSecondary: `${PL}/alrey-ivory-dress/back`,
+    imagePrimary: `/assets/products/ivory-silk-column-dress-front.svg`,
+    imageSecondary: `/assets/products/ivory-silk-column-dress-back.svg`,
   },
   {
     slug: 'emerald-velvet-wrap-gown',
@@ -77,8 +76,8 @@ const PRODUCTS: Product[] = [
       'Rich velvet wraps you in depth and warmth. A flattering wrap bodice and flowing skirt create a silhouette that moves beautifully.',
     details: ['Stretch velvet', 'Self-tie wrap', 'Fitted sleeves', 'Floor length'],
     badge: 'new',
-    imagePrimary: `${PL}/alrey-emerald-gown/front`,
-    imageSecondary: `${PL}/alrey-emerald-gown/back`,
+    imagePrimary: `/assets/products/emerald-velvet-wrap-gown-front.svg`,
+    imageSecondary: `/assets/products/emerald-velvet-wrap-gown-back.svg`,
   },
   {
     slug: 'rose-quartz-floral-midi',
@@ -91,8 +90,8 @@ const PRODUCTS: Product[] = [
     description:
       'A delicate floral print on flowing viscose crepe. The smocked bodice and tiered skirt bring a romantic, feminine feel to daytime and evening alike.',
     details: ['Smocked bodice', 'Tiered skirt', 'Adjustable straps', 'Lined'],
-    imagePrimary: `${PL}/alrey-floral-midi/front`,
-    imageSecondary: `${PL}/alrey-floral-midi/back`,
+    imagePrimary: `/assets/products/rose-quartz-floral-midi-front.svg`,
+    imageSecondary: `/assets/products/rose-quartz-floral-midi-back.svg`,
   },
   {
     slug: 'noir-satin-cami-dress',
@@ -105,8 +104,8 @@ const PRODUCTS: Product[] = [
     description:
       'Sleek satin on a bias cut with thin straps and a cowl neckline. Effortlessly dressed up or down, this is the wardrobe workhorse.',
     details: ['Bias-cut satin', 'Cowl neckline', 'Thin adjustable straps', 'Knee length'],
-    imagePrimary: `${PL}/alrey-noir-cami/front`,
-    imageSecondary: `${PL}/alrey-noir-cami/back`,
+    imagePrimary: `/assets/products/noir-satin-cami-dress-front.svg`,
+    imageSecondary: `/assets/products/noir-satin-cami-dress-back.svg`,
   },
   {
     slug: 'golden-hour-two-piece',
@@ -120,8 +119,8 @@ const PRODUCTS: Product[] = [
       'A shimmering knit set with a cropped top and high-waist wide-leg pant. The lurex thread catches light for an understated glow.',
     details: ['Lurex knit', 'Ribbed trims', 'Elastic back waist', 'Machine wash cold'],
     badge: 'bestseller',
-    imagePrimary: `${PL}/alrey-gold-set/front`,
-    imageSecondary: `${PL}/alrey-gold-set/back`,
+    imagePrimary: `/assets/products/golden-hour-two-piece-front.svg`,
+    imageSecondary: `/assets/products/golden-hour-two-piece-back.svg`,
   },
   {
     slug: 'scarlet-off-shoulder-gown',
@@ -134,8 +133,8 @@ const PRODUCTS: Product[] = [
     description:
       'A dramatic organza gown with an off-shoulder neckline and voluminous skirt. Made to turn heads at every entrance.',
     details: ['Layered organza', 'Off-shoulder bodice', 'Full skirt', 'Corset back'],
-    imagePrimary: `${PL}/alrey-scarlet-gown/front`,
-    imageSecondary: `${PL}/alrey-scarlet-gown/back`,
+    imagePrimary: `/assets/products/scarlet-off-shoulder-gown-front.svg`,
+    imageSecondary: `/assets/products/scarlet-off-shoulder-gown-back.svg`,
   },
   {
     slug: 'midnight-sequin-top',
@@ -149,8 +148,8 @@ const PRODUCTS: Product[] = [
       'A sleeveless sequin top with delicate mesh panels and a relaxed fit. Pair with tailored trousers or a satin skirt.',
     details: ['Sequin mesh', 'Relaxed fit', 'Mesh back panel', 'Pull-on style'],
     badge: 'new',
-    imagePrimary: `${PL}/alrey-sequin-top/front`,
-    imageSecondary: `${PL}/alrey-sequin-top/back`,
+    imagePrimary: `/assets/products/midnight-sequin-top-front.svg`,
+    imageSecondary: `/assets/products/midnight-sequin-top-back.svg`,
   },
   {
     slug: 'champagne-wrap-blouse',
@@ -163,8 +162,8 @@ const PRODUCTS: Product[] = [
     description:
       'An elegant wrap blouse in champagne silk blend with a soft drape and side tie. Transitions from office to evening effortlessly.',
     details: ['Silk-viscose blend', 'Side tie closure', 'Long sleeves', 'Blouse length'],
-    imagePrimary: `${PL}/alrey-champ-blouse/front`,
-    imageSecondary: `${PL}/alrey-champ-blouse/back`,
+    imagePrimary: `/assets/products/champagne-wrap-blouse-front.svg`,
+    imageSecondary: `/assets/products/champagne-wrap-blouse-back.svg`,
   },
   {
     slug: 'bordeaux-tailored-blazer',
@@ -177,8 +176,8 @@ const PRODUCTS: Product[] = [
     description:
       'A sharply tailored blazer in bordeaux wool blend with a single button and notch lapel. Structured yet comfortable — an instant upgrade to any outfit.',
     details: ['Wool-poly blend', 'Single-button closure', 'Notch lapel', 'Two flap pockets'],
-    imagePrimary: `${PL}/alrey-bordeaux-blazer/front`,
-    imageSecondary: `${PL}/alrey-bordeaux-blazer/back`,
+    imagePrimary: `/assets/products/bordeaux-tailored-blazer-front.svg`,
+    imageSecondary: `/assets/products/bordeaux-tailored-blazer-back.svg`,
   },
 ];
 
@@ -188,21 +187,21 @@ const COLLECTIONS: Collection[] = [
     name: 'Evening Gowns',
     tagline: 'Show-stopping silhouettes for unforgettable nights',
     category: 'gowns',
-    image: `${PL}/alrey-collection-gowns`,
+    image: `/assets/collections/evening-gowns.svg`,
   },
   {
     slug: 'cocktail-dresses',
     name: 'Cocktail Dresses',
     tagline: 'Elegant styles for every celebration',
     category: 'dresses',
-    image: `${PL}/alrey-collection-dresses`,
+    image: `/assets/collections/cocktail-dresses.svg`,
   },
   {
     slug: 'two-piece-sets',
     name: 'Two-Piece Sets',
     tagline: 'Polished pairs that work as hard as you do',
     category: 'two-piece',
-    image: `${PL}/alrey-collection-sets`,
+    image: `/assets/collections/two-piece-sets.svg`,
   },
 ];
 

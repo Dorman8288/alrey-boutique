@@ -23,7 +23,8 @@ import { TitleCasePipe } from '@angular/common';
       </aside>
       <div class="shop-main">
         <div class="shop-header">
-          <h1 class="section-title" style="font-size: 28px">
+          <div class="eyebrow">The Collection</div>
+          <h1 class="section-title" style="font-size: clamp(32px, 4vw, 48px)">
             {{ activeCategory ? (activeCategory | titlecase) : 'All Products' }}
           </h1>
           <p class="shop-count">{{ filteredProducts.length }} pieces available</p>

@@ -7,6 +7,12 @@ import { RouterLink } from '@angular/router';
   template: `
     <footer class="site-footer">
       <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-logo">Alrey Boutique</div>
+          <p class="footer-brand-desc">
+            Curated occasion wear for the woman who arrives and owns the room. Located in Capilano Mall, North Vancouver.
+          </p>
+        </div>
         <div class="footer-col">
           <h4>Info</h4>
           <ul>
@@ -31,13 +37,14 @@ import { RouterLink } from '@angular/router';
             <li>Unit #40, Capilano Mall</li>
             <li>935 Marine Drive</li>
             <li>North Vancouver, BC V7P 1S3</li>
-            <li>Daily 10am &ndash; 6pm</li>
+            <li>Daily 10am – 6pm</li>
             <li>604-723-6919</li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        &copy; {{ year }} Alrey Boutique &middot; Elegant Occasion Wear &middot; North Vancouver
+        <span>&copy; {{ year }} Alrey Boutique</span>
+        <span>Elegant Occasion Wear · North Vancouver</span>
       </div>
     </footer>
   `,

@@ -3,65 +3,66 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { ProductsService } from '../../shared/services/products.service';
 import { Product } from '../../shared/models/product.model';
 import { TitleCasePipe, CurrencyPipe } from '@angular/common';
+import { RevealDirective } from '../../shared/directives/reveal.directive';
 
 @Component({
   selector: 'app-product-detail',
-  imports: [RouterLink, TitleCasePipe, CurrencyPipe],
+  imports: [RouterLink, TitleCasePipe, CurrencyPipe, RevealDirective],
   template: `
-    @if (product()) {
+    @if (product(); as p) {
       <div class="product-detail">
-        <div class="product-gallery">
+        <div class="product-gallery" appReveal>
           <div class="product-gallery-main">
-            <img [src]="selectedImage()" [alt]="product()!.name" />
+            <img [src]="selectedImage()" [alt]="p.name" />
           </div>
           <div class="product-gallery-thumbs">
-            <div class="product-gallery-thumb" [class.active]="selectedImage() === product()!.imagePrimary" (click)="selectImage(product()!.imagePrimary)">
-              <img [src]="product()!.imagePrimary" [alt]="product()!.name + ' front'" />
+            <div class="product-gallery-thumb" [class.active]="selectedImage() === p.imagePrimary" (click)="selectImage(p.imagePrimary)">
+              <img [src]="p.imagePrimary" [alt]="p.name + ' front'" />
             </div>
-            <div class="product-gallery-thumb" [class.active]="selectedImage() === product()!.imageSecondary" (click)="selectImage(product()!.imageSecondary)">
-              <img [src]="product()!.imageSecondary" [alt]="product()!.name + ' back'" />
+            <div class="product-gallery-thumb" [class.active]="selectedImage() === p.imageSecondary" (click)="selectImage(p.imageSecondary)">
+              <img [src]="p.imageSecondary" [alt]="p.name + ' back'" />
             </div>
           </div>
         </div>
-        <div class="product-info">
-          <div class="product-info-category">{{ product()!.category | titlecase }}</div>
-          <h1 class="product-info-name">{{ product()!.name }}</h1>
+        <div class="product-info" appReveal [appRevealDelay]="120">
+          <div class="product-info-category">{{ p.category | titlecase }}</div>
+          <h1 class="product-info-name">{{ p.name }}</h1>
           <div class="product-info-price">
-            <span class="sale">{{ product()!.price | currency: 'USD' : 'symbol' : '1.0-0' }}</span>
-            @if (product()!.compareAtPrice) {
-              <span class="compare">{{ product()!.compareAtPrice | currency: 'USD' : 'symbol' : '1.0-0' }}</span>
+            <span class="sale">{{ p.price | currency: 'USD' : 'symbol' : '1.0-0' }}</span>
+            @if (p.compareAtPrice) {
+              <span class="compare">{{ p.compareAtPrice | currency: 'USD' : 'symbol' : '1.0-0' }}</span>
             }
           </div>
-          <p class="product-info-desc">{{ product()!.description }}</p>
+          <p class="product-info-desc">{{ p.description }}</p>
 
           <div class="product-info-section">
             <div class="product-info-label">Fabric</div>
-            <div class="product-info-value">{{ product()!.fabric }}</div>
+            <div class="product-info-value">{{ p.fabric }}</div>
           </div>
 
           <div class="product-info-section">
             <div class="product-info-label">Available Colors</div>
-            <div class="product-info-value">{{ product()!.colors.join(', ') }}</div>
+            <div class="product-info-value">{{ p.colors.join(', ') }}</div>
           </div>
 
           <div class="product-info-section">
             <div class="product-info-label">Size</div>
             <div class="size-selector">
-              @for (size of product()!.sizes; track size) {
+              @for (size of p.sizes; track size) {
                 <button class="size-btn" [class.active]="selectedSize() === size" (click)="selectSize(size)">{{ size }}</button>
               }
             </div>
           </div>
 
           <div class="product-actions">
-            <a routerLink="/contact" class="btn btn--block">Book Appointment to Try On</a>
-            <a routerLink="/contact" class="btn btn--outline btn--block">Ask About This Piece</a>
+            <a routerLink="/contact" class="btn"><span>Book Appointment to Try On</span></a>
+            <a routerLink="/contact" class="btn btn--outline"><span>Ask About This Piece</span></a>
           </div>
 
           <div class="product-meta">
-            <div><strong>Details:</strong></div>
-            <ul style="margin: 8px 0 0 20px; list-style: disc">
-              @for (detail of product()!.details; track detail) {
+            <strong>Details</strong>
+            <ul>
+              @for (detail of p.details; track detail) {
                 <li>{{ detail }}</li>
               }
             </ul>
@@ -69,7 +70,7 @@ import { TitleCasePipe, CurrencyPipe } from '@angular/common';
         </div>
       </div>
     } @else {
-      <div style="text-align: center; padding: 120px 24px">
+      <div style="text-align: center; padding: 160px 24px">
         <h1 style="font-size: 24px; margin-bottom: 16px">Product Not Found</h1>
         <a routerLink="/shop" class="link-arrow">Back to Shop</a>
       </div>
